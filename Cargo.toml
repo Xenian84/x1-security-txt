@@ -1,0 +1,17 @@
+[package]
+name = "x1-security-txt"
+version = "1.0.0"
+edition = "2021"
+description = "security.txt for X1 Contracts"
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/Xenian84/x1-security-txt"
+homepage = "https://x1ns.xyz"
+documentation = "https://docs.rs/x1-security-txt"
+keywords = ["x1", "security", "security.txt", "blockchain"]
+categories = ["cryptography", "no-std"]
+
+[dependencies]
+
+[features]
+default = []
+parser = []
